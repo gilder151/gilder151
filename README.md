@@ -33,7 +33,7 @@
 
 | Proyecto | Descripción | Tecnologías |
 |---|---|---|
-| **[Sistema de Gestión Académica])** | Matrículas, asistencia y calificaciones con login por roles (admin, docente, alumno) | Java, Spring Boot, Angular, MySQL, JWT |
+| **[Sistema de Gestión Académica]** | Matrículas, asistencia y calificaciones con login por roles (admin, docente, alumno) | Java, Spring Boot, Angular, MySQL, JWT |
 | **Sistema de Reservas de Salas de Estudio** | Aplicación web grupal (proyecto final UTP 2026) | Jakarta EE, WildFly, MySQL |
 | **Gestión de incidentes SOC** | Sistema de incidentes con estructuras de datos, módulo de pila | Java |
 | **Análisis y diseño de sistemas** | Casos de uso, diagramas de secuencia y arquitectura N-capas | UML |
